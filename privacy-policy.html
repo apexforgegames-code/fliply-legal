@@ -33,6 +33,7 @@
 <table>
   <tr><th>Data</th><th>When collected</th><th>Why</th></tr>
   <tr><td>Email address, display name</td><td>Only when you sign in with Google, Apple or an email address and password (optional)</td><td>Account identity, cloud sync. With email sign-in your password is held by Firebase Authentication, not by us, and a password-reset email can be sent. Apple may give us a private relay address instead of your real email.</td></tr>
+  <tr><td>Anonymous account ID (a random ID from Firebase Authentication, with no name or email)</td><td>Only if, as a guest, you use the free AI deck or AI hint, or send feedback</td><td>Lets our server accept the AI request and count it toward the daily limit per account; for feedback, links the message to it. No profile, decks or progress are stored under it.</td></tr>
   <tr><td>Flashcard decks and study progress</td><td>Always</td><td>Core app function — stored locally on your device; optionally synced to our servers when you sign in</td></tr>
   <tr><td>Account profile record in our database (email, display name, account creation time, first and last session times, number of sessions, and in-app upgrade-screen events)</td><td>When you sign in</td><td>Account and sync, and counting how many people come back (retention). Held in Google Cloud Firestore.</td></tr>
   <tr><td>App usage events (screens visited, sessions started)</td><td>After you confirm you are 13 or older in the app</td><td>App improvement via Firebase Analytics. There is no separate analytics switch in the App.</td></tr>
@@ -46,7 +47,7 @@
   <tr><td>Feedback you send in the App (the message you write, the app version, your app language, your platform (iOS, Android or web) and the time it was sent)</td><td>Only when you send feedback from Settings</td><td>Read by the Fliply team to improve the App. Stored in Google Cloud Firestore, linked to your account ID; if you are not signed in, the App creates an anonymous account ID for this. It is never sent to Firebase Analytics, never used for advertising and never published. Please do not include personal details in it.</td></tr>
 </table>
 
-<p><strong>Guest users (not signed in):</strong> Your decks and progress stay on your device. We do not collect your name or email. Guest use still involves technical data from Firebase Analytics and Crashlytics (see above). Read-aloud text and AI requests leave the device only if you agree to them in the App, as described in the table; guests can also use these features. If you send feedback as a guest, the App signs you in with an anonymous account ID so the message can be stored; we still do not collect your name or email.</p>
+<p><strong>Guest users (not signed in):</strong> Your decks and progress stay on your device. We do not collect your name or email. Guest use still involves technical data from Firebase Analytics and Crashlytics (see above). Read-aloud text and AI requests leave the device only if you agree to them in the App, as described in the table; guests can also use these features. If you use the free AI deck or AI hint as a guest, or send feedback as a guest, the App signs you in with an anonymous account ID so our server can accept the request (and, for feedback, store the message); we still do not collect your name or email.</p>
 <p><strong>On-device features:</strong> Importing cards from a photo uses text recognition on your phone; the image is not uploaded. Study reminders are local notifications scheduled on your phone.</p>
 
 <h2>3. How We Use Your Data</h2>
@@ -63,7 +64,7 @@
 <h2>4. Third-Party Services</h2>
 <table>
   <tr><th>Service</th><th>Provider</th><th>Privacy Policy</th></tr>
-  <tr><td>Firebase Analytics + Crashlytics + Authentication (Google, Apple and email sign-in) + Cloud Firestore</td><td>Google LLC</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+  <tr><td>Firebase Analytics + Crashlytics + Authentication (Google, Apple and email sign-in, and anonymous guest sign-in) + Cloud Firestore</td><td>Google LLC</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
   <tr><td>Sign in with Apple</td><td>Apple Inc.</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></td></tr>
   <tr><td>RevenueCat (subscriptions)</td><td>RevenueCat, Inc.</td><td><a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></td></tr>
   <tr><td>Google Gemini API (AI decks, hints and memory tricks)</td><td>Google LLC</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
