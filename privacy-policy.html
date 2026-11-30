@@ -21,7 +21,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Fliply by Apex Forge &nbsp;·&nbsp; Last updated: November 28, 2026 &nbsp;·&nbsp; Effective: November 28, 2026</p>
+<p class="meta">Fliply by Apex Forge &nbsp;·&nbsp; Last updated: November 29, 2026 &nbsp;·&nbsp; Effective: November 29, 2026</p>
 
 <p>This Privacy Policy explains how Apex Forge ("we", "us", "our") collects, uses, and protects information when you use the Fliply mobile application ("App"). By using Fliply you agree to this policy.</p>
 
@@ -36,13 +36,13 @@
   <tr><td>Anonymous account ID (a random ID from Firebase Authentication, with no name or email)</td><td>Only if, as a guest, you use the free AI deck or AI hint, or send feedback</td><td>Lets our server accept the AI request and count it toward the daily limit per account; for feedback, links the message to it. No profile, decks or progress are stored under it.</td></tr>
   <tr><td>Flashcard decks and study progress</td><td>Always</td><td>Core app function — stored locally on your device; optionally synced to our servers when you sign in</td></tr>
   <tr><td>Account profile record in our database (email, display name, account creation time, first and last session times, number of sessions, and in-app upgrade-screen events)</td><td>When you sign in</td><td>Account and sync, and counting how many people come back (retention). Held in Google Cloud Firestore.</td></tr>
-  <tr><td>App usage events (screens visited, sessions started)</td><td>After you confirm you are 13 or older in the app</td><td>App improvement via Firebase Analytics. There is no separate analytics switch in the App.</td></tr>
-  <tr><td>Crash reports and device info (stack trace, device model, OS and app version, a random per-install identifier)</td><td>When the app crashes. The crash reporter starts only after you confirm you are 13 or older</td><td>Bug fixing via Firebase Crashlytics. No user ID and no deck content is attached.</td></tr>
+  <tr><td>App usage events (screens visited, sessions started)</td><td>After you confirm you are 13 or older in the app</td><td>App improvement via Firebase Analytics. You can switch it off at any time in Settings ("Share anonymous usage data and crash reports").</td></tr>
+  <tr><td>Crash reports and device info (stack trace, device model, OS and app version, a random per-install identifier)</td><td>When the app crashes. The crash reporter starts only after you confirm you are 13 or older</td><td>Bug fixing via Firebase Crashlytics. No user ID and no deck content is attached. You can switch it off at any time in Settings ("Share anonymous usage data and crash reports"); reports not yet sent are then deleted from your device.</td></tr>
   <tr><td>Purchase history and subscription status</td><td>Only if you make a purchase (a subscription, when paid plans are available, or the optional one-time support purchase)</td><td>Subscription management via RevenueCat. Paid plans are currently switched off.</td></tr>
   <tr><td>AI deck topic (the topic text you type)</td><td>Only after you agree in the App, when you use AI deck generation</td><td>Sent through our server to Google Gemini to generate flashcards</td></tr>
   <tr><td>AI hint / memory-trick input (the front and back text of the card you ask about, and your language settings)</td><td>Only after you agree in the App, when you ask for a hint or memory trick</td><td>Sent through our server to Google Gemini to write the hint</td></tr>
   <tr><td>Read-aloud text (the card text being read, and its language)</td><td>Only after you agree in the App (guests too). Otherwise the App speaks with your phone's own voice and sends nothing</td><td>Sent through our server (Cloudflare) to Microsoft's read-aloud voice service, or to Google Cloud Text-to-Speech if Microsoft is unavailable. Cloudflare may cache the resulting audio, keyed by that text.</td></tr>
-  <tr><td>Decks you choose to share (deck name, card text, notes, memory tricks, and your account ID)</td><td>When you share a deck</td><td>Published in a public database so anyone with the link can open it. The shared deck record is readable by anyone and can be found without the link. It carries your account ID, not your email.</td></tr>
+  <tr><td>Decks you choose to share (deck name, card text, notes, memory tricks, and your account ID)</td><td>When you share a deck</td><td>Published in a public database so anyone with the link can open it. Shared decks cannot be searched or listed; anyone who has the link can read the deck record. It carries your account ID, not your email.</td></tr>
   <tr><td>Weekly leaderboard entry (your account display name and weekly score)</td><td>Only if you are signed in and switch the leaderboard on</td><td>Shown to all users of the leaderboard</td></tr>
   <tr><td>Feedback you send in the App (the message you write, the app version, your app language, your platform (iOS, Android or web) and the time it was sent)</td><td>Only when you send feedback from Settings</td><td>Read by the Fliply team to improve the App. Stored in Google Cloud Firestore, linked to your account ID; if you are not signed in, the App creates an anonymous account ID for this. It is never sent to Firebase Analytics, never used for advertising and never published. Please do not include personal details in it.</td></tr>
 </table>
@@ -84,7 +84,7 @@
 </ul>
 
 <h2>6. Children's Privacy</h2>
-<p>Fliply is not directed at children under the age of 13. The App asks you to confirm that you are 13 or older; Firebase Analytics and the crash reporter start only after that answer. We do not knowingly collect personal information from children under 13. If you are under 13, please do not sign in and do not enter personal information. If we learn that we have collected personal data from a child under 13, we will delete it promptly. Contact us at <a href="mailto:apexforge.games@gmail.com">apexforge.games@gmail.com</a> if you have concerns.</p>
+<p>Fliply is not directed at children under the age of 13. The App asks you to confirm that you are 13 or older; Firebase Analytics and the crash reporter start only after that answer. Usage statistics and crash reports are on after you confirm your age and can be switched off at any time in Settings. We use them on the basis of our legitimate interest in keeping the App working, and, where the law requires your consent (for example in the EU), on your consent. We do not knowingly collect personal information from children under 13. If you are under 13, please do not sign in and do not enter personal information. If we learn that we have collected personal data from a child under 13, we will delete it promptly. Contact us at <a href="mailto:apexforge.games@gmail.com">apexforge.games@gmail.com</a> if you have concerns.</p>
 
 <h2>7. Your Rights</h2>
 <p>Depending on where you live, you may have the following rights regarding your personal data:</p>
@@ -93,7 +93,7 @@
   <li><strong>Correction</strong> — request correction of inaccurate data</li>
   <li><strong>Deletion (Right to Erasure)</strong> — request that we delete your account and associated data. You can delete your account in the App (Settings → Delete account), which removes your synced decks, settings, profile record, feedback messages and your sign-in account. Shared decks and leaderboard entries are not removed by this; to have them removed, email <a href="mailto:apexforge.games@gmail.com">apexforge.games@gmail.com</a> with subject "Delete my account". We will complete the deletion within 30 days.</li>
   <li><strong>Portability</strong> — export your decks at any time via Settings → Data → Export backup</li>
-  <li><strong>Withdraw consent</strong> — switch off "AI deck creation" and "Online voices" at any time in Settings. After that, nothing is sent for AI or server read-aloud, and read-aloud uses your phone's own voice.</li>
+  <li><strong>Withdraw consent</strong> — switch off "AI deck creation", "Online voices" and "Share anonymous usage data and crash reports" at any time in Settings. After that, nothing is sent for AI or server read-aloud (read-aloud uses your phone's own voice), and no usage statistics or crash reports leave your device.</li>
   <li><strong>Advertising ID</strong> — the App does not use your device advertising ID, shows no ads and has no tracking prompt. The advertising-ID permissions and ad-related Analytics settings are switched off in the App.</li>
 </ul>
 <p>For GDPR (EU) or Israeli Privacy Law (חוק הגנת הפרטיות) requests, contact us and we will respond within 30 days.</p>
